@@ -1,4 +1,4 @@
-# Semana 1
+# Semana 2
 # Capítulo 2 – Algoritmia elemental  
 **Fundamentos de algoritmia – Brassard & Bratley**
 
